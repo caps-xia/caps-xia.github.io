@@ -22,7 +22,7 @@ actions:
 
 highlights:
   - header: 上游贡献 · google/adk-java
-    description: 从生产环境的深度使用出发，向上游提交问题与修复——5 个 issue、2 个 PR，修复已随 v1.12.0 正式发版
+    description: 从生产环境的深度使用出发，向上游提交问题与修复——6 个 issue（4 个收官）、2 个 PR 已合并、修复随 v1.12.0 / v1.17.0 正式发版
     features:
       - title: 工具 schema 转换丢失 enum/items
         icon: puzzle-piece
@@ -43,6 +43,11 @@ highlights:
         icon: plug-circle-xmark
         details: 断开后模型后台空烧 token 且无取消 API。获社区独立确认与修复 PR；本人完成生产环境验证并被引用至评审材料。
         link: https://github.com/google/adk-java/issues/1618
+
+      - title: 包装 ChatModel 缺 options 覆写致 CCE
+        icon: triangle-exclamation
+        details: 未覆写 getOptions() 的包装模型 + 工具请求 → 深处 ClassCastException 难以定位。探针实证 + PR #1771 四轮 review 后合并（12-04）。
+        link: https://github.com/google/adk-java/issues/1731
 
 copyright: false
 footer: |-
