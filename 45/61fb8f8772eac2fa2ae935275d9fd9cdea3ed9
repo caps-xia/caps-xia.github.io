@@ -1,0 +1,16 @@
+src/README.md
+  h_557c0f9a241549 25
+src/md/ai-engineering/adk-java-contribution-story.md
+  h_557c0f9a241549 85,88
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.7",
+  "base_commit_sha": "4561fb8f8772eac2fa2ae935275d9fd9cdea3ed9",
+  "prompts": {},
+  "humans": {
+    "h_557c0f9a241549": {
+      "author": "jixing.xia <caps_xia@163.com>"
+    }
+  }
+}
