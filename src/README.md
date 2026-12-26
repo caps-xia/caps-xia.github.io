@@ -22,7 +22,7 @@ actions:
 
 highlights:
   - header: 上游贡献 · google/adk-java
-    description: 从生产环境的深度使用出发，向上游提交问题与修复——6 个 issue（4 个收官）、2 个 PR 已合并、修复随 v1.12.0 / v1.17.0 正式发版
+    description: 从生产环境的深度使用出发，向上游提交问题与修复——6 个 issue（4 个收官）、2 个 PR 已合并、修复随 v1.12.0 / v2.0.x 正式发版
     features:
       - title: 工具 schema 转换丢失 enum/items
         icon: puzzle-piece
